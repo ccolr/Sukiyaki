@@ -259,12 +259,12 @@ https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge
 [NetEaseMusic]
 https://ruleset.skk.moe/List/non_ip/neteasemusic.conf
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/NetEaseMusic/NetEaseMusic.list
-EXCLUDE: onetrust.com
-EXCLUDE: us-west-2.amazonaws.com
 
 [Netflix]
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Netflix/Netflix.list
 https://raw.githubusercontent.com/meslcloud/Rule/refs/heads/main/Surge/Netflix.list
+EXCLUDE: onetrust.com
+EXCLUDE: us-west-2.amazonaws.com
 
 [Niconico]
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Niconico/Niconico.list
