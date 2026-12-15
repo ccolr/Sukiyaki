@@ -213,10 +213,18 @@ def main():
     repo_root = os.path.dirname(script_dir)
 
     parser = argparse.ArgumentParser(description="Fetch and process Surge modules into Surge_Modules/")
-    parser.add_argument("-i", "--input", default=os.path.join(script_dir, "surge_modules.txt"),
-                        help="module list file (default: Tool/surge_modules.txt)")
-    parser.add_argument("-o", "--output", default=os.path.join(repo_root, "Surge_Modules"),
-                        help="output directory (default: Surge_Modules/)")
+    parser.add_argument(
+        "-i",
+        "--input",
+        default=os.path.join(script_dir, "surge_modules.txt"),
+        help="module list file (default: Tool/surge_modules.txt)",
+    )
+    parser.add_argument(
+        "-o",
+        "--output",
+        default=os.path.join(repo_root, "Surge_Modules"),
+        help="output directory (default: Surge_Modules/)",
+    )
     args = parser.parse_args()
 
     os.makedirs(args.output, exist_ok=True)
