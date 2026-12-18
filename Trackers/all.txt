@@ -362,6 +362,7 @@ udp://tracker.plx.im:6969/announce
 udp://tracker.transfur.org:6969/announce
 udp://tracker.willy.pro:6969/announce
 udp://tracker.ygg.okade.pro:1337/announce
+udp://hidden.torrentonline.cc:42069/announce
 http://tracker.opentrackr.org:1337/announce
 http://open.tracker.cl:1337/announce
 http://tracker.qu.ax:6969/announce
@@ -1072,6 +1073,7 @@ http://www.chouchou.club80/announce
 http://www.loushao.net80/announce
 http://yet-another-public-tracker.i2p:80/announce
 http://yggtracker.i2p.rocks:80/announce
+http://tracker.xn--djrq4gl4hvoi.top:80/announce
 https://tracker.aburaya.live:443/announce
 https://track3r.site:443/announce
 https://t1.hloli.org:443/announce
@@ -1292,6 +1294,7 @@ https://tracker.linvk.com:443/announce
 https://tracker.qingwapt.org:443/announce
 https://tracker.quix.cf/announce
 https://tracker.yume-hatsuyuki.moe:443/announce
+https://edgev.duckdns.org:443/announce
 wss://tracker.openwebtorrent.com:443/announce
 wss://qot.abiir.top:443/announce
 wss://tracker.dnlab.net:443/announce
