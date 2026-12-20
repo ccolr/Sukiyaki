@@ -353,6 +353,7 @@ udp://tracker.openface.co:6969/announce
 udp://tracker.transfur.org:6969/announce
 udp://tracker.willy.pro:6969/announce
 udp://tracker.ygg.okade.pro:1337/announce
+udp://hidden.torrentonline.cc:42069/announce
 http://tracker.opentrackr.org:1337/announce
 http://open.tracker.cl:1337/announce
 http://tracker.qu.ax:6969/announce
